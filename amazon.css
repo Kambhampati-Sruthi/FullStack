@@ -1,0 +1,50 @@
+.flex-container{
+    flex-direction:row;
+    display:flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    align-items: center;
+    height:550px;
+    width:550px;
+
+}
+.flex-container1{
+    flex-direction:column;
+    display:flex;
+    justify-content:center;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    align-items: center;
+    height:800px;
+    width:800px;
+
+}
+.flex-item{
+    flex-direction:column;
+    display:flex;
+    height:250px;
+    width:250px;
+    justify-content:center;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    align-items: center;
+}
+.flex-item1{
+    flex-direction:column;
+    display:flex;
+    height:200px;
+    width:200px;
+    justify-content:center;
+    flex-wrap: wrap;
+    background-color: aliceblue;
+    align-items: center;
+}
+p{
+    font-family: 'Times New Roman', Times, serif;
+
+}
+h3{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight:bold;
+}

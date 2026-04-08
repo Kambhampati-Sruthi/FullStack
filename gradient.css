@@ -1,0 +1,13 @@
+h1{
+    background:linear-gradient(120deg,purple,orange);
+    color:transparent;
+    background-clip: text;
+    text-align: center;
+
+}
+.container{
+    margin:20px auto;
+    width:450px;
+    height:300px;
+    background: linear-gradient(210deg,violet,indigo,blue,green,yellow,orange,red);
+}

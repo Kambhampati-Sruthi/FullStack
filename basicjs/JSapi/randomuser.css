@@ -1,0 +1,32 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    width:100%;
+    height:100vh;
+    background: linear-gradient(235deg,lightskyblue,lightpink);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:1.2em;
+    justify-content: center;
+}
+img {
+    width:200px;
+    height:200px;
+    border-radius: 50%;
+    border:2px solid blue;
+}
+.field{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:1.2em;
+    justify-content: center;
+}
+.field h4{
+    font: weight 530px;
+}

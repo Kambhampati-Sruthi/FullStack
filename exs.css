@@ -1,0 +1,226 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    margin:0px;
+    padding:0px;
+    background-color: antiquewhite;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:2em;
+}
+
+.container{
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+    height:450px;
+    width:100%;
+    border:3px solid blue;
+    gap:4em;
+}
+.container .box1{
+    height:100px;
+    width:100px;
+    border-radius:5px;
+    background-color: purple;
+    animation:anim1 alternate-reverse infinite 3s;
+}
+.container .box2{
+    height:100px;
+    width:100px;
+    border-radius: 50px;
+    background-color: orange;
+    animation:anim2 linear infinite  2s;
+}
+.container .box3{
+    height:100px;
+    width:100px;
+    border-radius: 5px;
+    background-color:green;
+    animation:anim3 infinite 1s;
+}
+.container .box4{
+    height:100px;
+    width:100px;
+    border-radius: 50px;
+    border:10px solid gold;
+    background-color:white;
+    animation:anim4 infinite 1s;
+    border-top:6px solid green;
+
+}
+.container .box5{
+    height:100px;
+    width:100px;
+    border-radius: 50px;
+    background-color:green;
+    animation:anim5 infinite 3s;
+}
+.container .box6{
+    height:100px;
+    width:100px;
+    border-radius: 5px;
+    background-color:deepskyblue;
+    animation:anim6 infinite 3s;
+}
+.container .box7{
+    height:100px;
+    width:100px;
+    border-radius: 5px;
+    background-color:chocolate;
+    animation:anim7 infinite 3s;
+}
+@keyframes anim1{
+    from{
+        rotate:360deg;
+    }
+    to{
+        rotate:0deg;
+    }
+}
+@keyframes anim2{
+0%,100%{
+    opacity:0;
+}
+50%{
+    opacity:100%;
+    background-color:blue;
+}
+}
+@keyframes anim3{
+    from{
+        transform:translateX(20px);
+    }
+    to{
+         transform: translateX(100px);
+         background-color: pink;
+    }
+}
+@keyframes anim4{
+ 100%{
+    rotate:360deg;
+ }
+ 0%{
+    rotate:0deg;
+    border-bottom:6px solid green;
+ }
+}
+@keyframes anim5{
+ 100%{
+    transform:translateY(0px);
+ }
+ 50%{
+    transform:translateY(-200px);
+    box-shadow:0px 200px 10px greenyellow;
+    scale:0.8s;
+ }
+}
+@keyframes anim6{
+ 100%,0%{
+    transform:translateX(0px);
+    box-shadow:inset 200px 0px 0px gold;
+ }
+ 50%{
+    transform:translateX(200px);
+    box-shadow:inset 200px 0px 0px blue;
+    scale:0.8s;
+ }
+ 
+}
+@keyframes anim7{
+ 100%{
+    transform:translateY(0px);
+ }
+ 50%{
+    transform:translateY(-300px);
+    box-shadow:0px 200px 10px gold;
+    scale:0.8s;
+ }
+}
+.container1{
+border:2px solid black;
+width:100%;
+height:350px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+.container1 .box1{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    animation:anim11 infinite 3s;
+}
+.container1 .box2{
+    height:100px;
+    width:100px;
+    background-color:crimson;
+    animation:anim12 infinite 3s;
+}
+@keyframes anim11{
+    from{
+        transform:translateX(0px);
+    }
+    to{
+        transform:translateX(400px);
+        background-color:crimson;
+        border-radius:50%;
+    }
+}
+@keyframes anim12{
+    from{
+        transform:translateX(0px);
+    }
+    to{
+        transform:translateX(-400px);
+        background-color:aqua;
+        border-radius:50%;
+    }
+}
+.form{
+    background-color: azure;
+    border: 2px solid rgb(209, 245, 245);
+    height:450px;
+    width:350px;
+    gap:2em;
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content:center;
+    margin:10px;
+    padding:20px;
+}
+.form .input-field {
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items: start;
+    justify-content: start;
+    gap:0.5em;
+}
+.form .input-field input,.form .input-field select {
+    width:100%;
+    padding:8px;
+}
+.form .input-field:focus-within label{
+    width:100%;
+    color:blue;
+}
+.form button{
+    padding:12px;
+    width:100%;
+    background-color: cyan;
+}
+.form button:active{
+ scale:0.6s;
+transition:all ease-in 200ms;
+}
+.form .input-field:focus-within input,.form .input-field:focus-within option{
+    color:blue;
+}

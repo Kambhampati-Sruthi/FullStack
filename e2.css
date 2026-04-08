@@ -1,0 +1,36 @@
+.bk{
+    color:red;
+    background-color: orange;
+    border-radius: 15px;
+    border-color:blue;
+    padding:5px;
+    height:100px;
+    width:150px;
+    text-align: center;
+    margin:60px;
+    margin-left: 300px;
+}
+h1{ 
+    padding:20px;
+    color:deeppink;
+    font-style: normal;
+    font-weight: bold;
+    font-size:30px;
+    text-align: center;
+}
+p{
+    padding:10px;
+    color:blueviolet;
+    font-style: normal;
+    font-weight:lighter;
+    font-size:20px;
+    text-align: center;
+}
+div{
+    background-color:cyan;
+    height: 800px;
+}
+.em{
+        background-color:chartreuse;
+
+}

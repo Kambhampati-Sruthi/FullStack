@@ -1,0 +1,39 @@
+.heading{
+    font-size: 40px;
+    color:aqua;
+}
+@media(max-width:600px){
+  .heading{
+    font-size: 40px;
+    color:deeppink;
+}  
+}
+.heading1{
+    font-size:40px;
+    color:darkgreen;
+}
+@media((min-width:600px) and (max-width:800px)){
+    .heading1{
+        font-size:40px;
+        color:darkgoldenrod;
+    }
+}
+.heading2{
+    color:khaki;
+    font-size:40px;
+}
+@media(orientation: landscape){
+.container{
+    background-color: gold;
+}
+}
+@media(orientation:portrait){
+.container{
+    background-color:green;
+}
+}
+@media screen and (orientation:landscape) and (min-width:400px){
+    .container1{
+        background-color:lawngreen;
+    }
+}

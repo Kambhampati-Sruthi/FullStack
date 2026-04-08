@@ -1,0 +1,103 @@
+*{
+    margin:0px;
+    padding:0px;
+    text-align: center;
+    box-sizing: border-box;
+}
+h1{
+    margin:20px;
+    padding:5px;
+    text-align: center;
+    color:darkorange;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+table {
+    padding:20px;
+    margin:auto;
+    border-color: chartreuse;
+    width:500px;
+    text-align: center;
+    border-collapse:collapse;
+}
+table thead{
+    background-color:chartreuse;
+    padding:5px;
+
+}
+table tbody tr td{
+    padding:8px;
+    border:2px solid black;
+
+}
+table tbody tr:nth-child(odd){
+    background-color: rgb(167, 252, 167);
+}
+table thead th{
+    padding:8px;
+    border:2px solid black;
+}
+.container{
+    font-weight:bold;
+    margin :20px auto;
+    padding:30px;
+ background-color: azure;
+ box-shadow: 0px 0px 5px grey;
+ width:450px;
+border:2px solid black;
+border-radius: 10px;
+
+}
+.container button{
+    border:none;
+    padding:8px 16px;
+    margin-right: 15px;
+    box-shadow: 0px 0px 5px gray;
+    cursor:pointer;
+    transition: all ease-in 200ms;
+}
+
+.container .btn1{
+    background-color:deeppink;
+    border:2px solid deeppink;
+    color:white;
+    
+}
+.container .btn2{
+    background-color:aqua;
+    border:2px solid aqua;
+    color:white;
+    
+}
+.container .btn3{
+    background-color:chartreuse;
+     border:2px solid chartreuse;
+    color:white;
+    
+}
+.container .btn4{
+    background-color:darkturquoise;
+     border:2px solid darkturquoise;
+    color:white;
+    
+}
+.container .btn1:hover{
+    box-shadow:0px 0px 15px rgb(235, 112, 178);
+    transition: all ease-in 250ms;
+    transform:translateY(8px);
+}
+
+.container .btn2:hover{
+    box-shadow:0px 0px 15px rgb(97, 217, 217);
+    transition: all ease-in 250ms;
+    transform:translateY(8px);
+}
+.container .btn3:hover{
+    box-shadow:0px 0px 15px rgb(160, 214, 107);
+    transition: all ease-in 250ms;
+    transform:translateY(8px);
+}
+.container .btn4:hover{
+    box-shadow:0px 0px 15px rgb(79, 189, 191);
+    transition: all ease-in 250ms;
+    transform:translateY(8px);
+}

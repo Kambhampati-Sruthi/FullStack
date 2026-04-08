@@ -1,0 +1,478 @@
+*{
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+html{
+    scroll-padding-top:120px;
+}
+.nav{
+    display: flex;
+    flex-direction:row;
+    width:100%;
+    height:12vh;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(17, 17, 232);
+    padding:3% 3%;
+    transition:all ease-in 0.3s;
+    position:fixed;
+    z-index:1000;
+    top:0;
+}
+.nav h1{
+  color:white;
+}
+body{
+  padding-top:12vh;
+}
+.nav .menu{
+    display: flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-evenly;
+    gap:2.5em;
+    color:aliceblue;
+}
+.nav .menu a{
+    color:white;
+    text-decoration-line:none;
+    position: relative;
+}
+.nav .menu a span{
+    color:white;
+    text-decoration-line:none;
+    position:absolute;
+    width:0;
+    left:0;
+    bottom:-8px;
+    height:4px;
+    transition: all ease-in 300ms;
+}
+.nav .menu a:hover span{
+  width:100%;
+}
+.hero{
+    padding:5% 5%;
+    display: flex;
+    align-items:center;
+    justify-content: start;
+    flex-direction: column;
+    gap:2em;
+
+}
+.hero h2{
+    color: blue;
+}
+.hero h3{
+    font-style: italic;
+    font-weight:450;
+    
+}
+.hero #btn1{
+    background-color: rgb(31, 31, 194);
+    padding:12px 12px;
+    border:2px solid blue;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:all ease-in 0.3s;
+}
+.hero #btn2{
+    background-color:dodgerblue;
+    padding:12px 12px;
+    border:2px solid blue;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    transition:all ease-in 0.3s;
+}
+.hero #btn1:hover,.hero #btn2:hover{
+    transform:scale(1.1);
+}
+img{
+    width:100%;
+    transition: all ease-in 0.3s;
+    border-radius: 2px;
+    margin:3% 3%;
+    overflow: hidden;
+    display: inline-block;
+
+}
+img:hover{
+    transform:scale(1.1);
+    cursor:pointer;
+}
+.desc{
+  margin:3% 3%;
+  display: flex;
+  flex-direction: column;
+  gap:3em;
+}
+.desc img{
+    margin-bottom: 50px;
+    width:100%;
+    transition: all ease-in 0.3s;
+    border-radius: 2px;
+    display:block;
+    overflow: hidden;
+    transform-origin: center top;
+}
+.desc img:hover{
+    transform:scale(1.1);
+    cursor:pointer;
+}
+.card-container{
+    width:100%;
+    display: flex;
+    align-items:center;
+    justify-content: start;
+    flex-wrap:wrap;
+    gap:2em;
+    height:auto;
+    padding:2% 2%;
+
+}
+.card-container .card{
+    width:27%;
+    height:300px;
+    display: flex;
+    align-items:center;
+    justify-content: start;
+    flex-direction: column;
+    border:2px solid white;
+    padding:20px 20px;
+    margin:10px 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    gap:1.2em;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    overflow: hidden;
+    margin-bottom: 10px;
+
+}
+.card-container .card:hover{
+     transform: translateY(-10px);
+     box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+
+}
+.card-container i {
+  font-size: 50px;
+  transition: color 0.3s ease;
+}
+
+.card-container .ri-run-fill {
+  color: #4CAF50;
+}
+.card-container .ri-run-fill:hover {
+  color: #2E7D32;
+}
+
+.card-container .ri-heart-pulse-line {
+  color: #E91E63;
+}
+.card-container .ri-heart-pulse-line:hover {
+  color: #AD1457;
+}
+
+.card-container .ri-drop-fill {
+  color: #2196F3;
+}
+.card-container .ri-drop-fill:hover {
+  color: #1565C0;
+}
+
+.card-container .ri-battery-2-charge-fill {
+  color: #4CAF50;
+}
+.card-container .ri-battery-2-charge-fill:hover {
+  color: #2E7D32;
+}
+
+.card-container .ri-notification-3-fill {
+  color: #FFC107;
+}
+.card-container .ri-notification-3-fill:hover {
+  color: #FFA000;
+}
+
+.card-container .ri-hotel-bed-fill {
+  color: #3F51B5;
+}
+.card-container .ri-hotel-bed-fill:hover {
+  color: #283593;
+}
+.desc{
+  padding:2% 2%;
+  margin:3% 3%;
+  width:100%;
+  border-radius:20px;
+  display:flex;
+  flex-direction: column;
+  align-items:flex-start;
+  justify-content:start;
+  height:auto;
+  gap:1.2em;
+
+}
+.desc img{
+  width:100%;
+  border-radius:10px;
+  display: block;
+  margin:1% 0.5%;
+}
+.desc p{
+  text-overflow:hidden;
+
+}
+.desc h2{
+  color:blue;
+  text-align:center;
+}
+.gallery {
+  width:100%;
+  padding:2%;
+  margin:3% auto;
+  
+}
+.gallery .images{
+  width:100%;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:1.2em;
+}
+.gallery .images img{
+  height: 250px;
+  width:100%;
+  object-fit: cover;
+  border-radius:2px;
+  cursor: pointer;
+  transition: transform all ease-in 0.3s;
+}
+.gallery .images img:hover{
+  transform:scale(1.1);
+}
+.gallery h1{
+  color:blue;
+  margin-bottom: 1em;
+}
+.benefits{
+  color:blue;
+  margin:3% 3%;
+  gap:1.2em;
+}
+.benefits .benefit{
+  color:black;
+  display: flex;
+  margin:3% 3%;
+  gap:1.2em;
+}
+.ri-money-dollar-circle-fill {
+  color: #2ecc71;
+}
+
+.ri-heart-pulse-fill {
+  color: #3498db;
+}
+
+.ri-star-fill {
+  color: #f1c40f;
+}
+
+.ri-smartphone-fill {
+  color:blueviolet;
+}
+
+.ri-hand-heart-fill {
+  color: #e74c3c;
+}
+
+.ri-shield-check-fill {
+  color: #34495e;
+}
+.benefit i {
+  transition: transform 0.3s ease;
+  font-size: 32px;
+}
+
+.benefit i:hover {
+  transform: scale(1.2);
+}
+.Testimonials{
+  background-color:rgb(17, 17, 232);
+  margin:3% 3%;
+  display: flex;
+  width:100%;
+  flex-direction: column;
+  height:auto;
+  padding:40px 20px;
+}
+.Testimonials h1{
+  color:#fff;
+  text-align: center;
+  margin-bottom: 25px;
+}
+.Testimonials .Testimonial1{
+  margin:1% 1%;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transform: scale(1);
+  padding: 30px 20px;
+  border-radius:25px;
+
+}
+.Testimonials .Testimonial1 h3{
+  color:blue;
+  text-align: center;
+  margin-top: 10px;
+}
+.Testimonials .Testimonial1 p{
+  font-style: italic;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.Testimonials .Testimonial2{
+  margin:1% 1%;
+  background-color: #fff;
+  box-shadow:0 4px 6px rgba(0,0,0,0.1);
+  transform: scale(1);
+  padding: 30px 20px;
+  border-radius:25px;
+}
+.Testimonials .Testimonial2 h3{
+  color:blue;
+  text-align: center;
+  margin-top: 10px;
+}
+.Testimonials .Testimonial2 p{
+  font-style: italic;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.Testimonials .Testimonial3{
+  margin:1% 1%;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transform: scale(1);
+  padding: 30px 20px;
+  border-radius:25px;
+}
+.Testimonials .Testimonial3 h3{
+  color:blue;
+  text-align: center;
+  margin-top: 10px;
+}
+.Testimonials .Testimonial3 p{
+  font-style: italic;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.contact{
+  width:100%;
+  height:auto;
+  margin:3% 3%;
+  padding:2% 2%;
+}
+.contact h1{
+  text-align: center;
+  color:blue;
+}
+.contact form{
+  width:100%;
+  height:auto;
+  display:flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  color:black;
+  gap:15px;
+  padding:15px;
+}
+.contact form input,.contact form textarea{
+  width:100%;
+  height:auto;
+  display:flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  color:black;
+  gap:15px;
+  padding:15px;
+  border-radius:5px;
+}
+.contact button{
+  padding:20px 30px;
+  margin:3% 3%;
+  color:white;
+  background-color: blue;
+  border:none;
+  border-radius: 15px;
+  cursor:pointer;
+  transition: all ease-in 0.3s;
+}
+.contact button:hover{
+   transform:scale(0.9);
+}
+.contact .address{
+  margin:2% 3%;
+  border:2px solid white;
+  background-color: #fff;
+  box-shadow: 0 3px 3px whitesmoke;
+  padding:30px 20px;
+}
+.contact .address h4{
+  color:rgb(69, 69, 186);
+  margin-bottom: 10px;
+}
+.contact .address p{
+  gap:1.5em;
+}
+.footer{
+  background-color:#333;
+  margin:3% 3%;
+  padding:20px 20px;
+  text-align: center;
+  color:#ddd;
+  display:flex;
+  align-items: center;
+  justify-content: start;
+  flex-direction: column;
+  gap:1.1em;
+}
+.footer h3{
+  color:blue;
+}
+.footer hr {
+  border: none;
+  height: 3px;
+  background-color: rgba(128, 128, 128, 0.116);
+  margin: 20px 0;
+}
+.footer ul{
+  list-style-type: none;
+  gap:2em;
+}
+.footer .quick-links{
+  gap:1.2em;
+  display:flex;
+  flex-direction: column;
+}
+.footer .social-links{
+  gap:1.2em;
+  display:flex;
+  flex-direction:row;
+}
+.footer li a{
+  color:#ddd;
+  text-decoration: none;
+}
+@media screen and (max-width:550px){
+  .nav .menu{
+    flex-direction:row;
+    gap:1em;
+  }
+  .card-container .card{
+    width:100%;
+  }
+  .gallery .images{
+    grid-template-columns: 1fr;
+  }
+}
